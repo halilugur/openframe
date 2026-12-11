@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Openframe",
+  "version": "0.1.1",
+  "identifier": "com.openframe.desktop",
+  "build": {
+    "frontendDist": "../../assets/ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self' tauri: http://tauri.localhost; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' openframe-app: data: blob:; media-src 'self' openframe-app: blob:; font-src 'self' openframe-app: data:; connect-src 'self' openframe-app: ipc: http://ipc.localhost tauri: http://tauri.localhost; worker-src 'self' blob:; frame-src openframe-cap:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.png"
+    ],
+    "fileAssociations": [
+      {
+        "ext": ["opn"],
+        "name": "Openframe Project",
+        "description": "Openframe Video Project",
+        "role": "Editor"
+      }
+    ]
+  }
+}

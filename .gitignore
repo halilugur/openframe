@@ -1,0 +1,19 @@
+# Rust & Tauri build outputs
+target/
+dist/
+
+# Generated showcase media & demo exports
+demo_output/
+
+# Optional large external binaries / runtime bundles
+resources/bin/
+resources/vendor/
+resources/tessdata/
+resources/styles/*
+!resources/styles/catalog.json
+
+# Environment & OS files
+.env
+.env.*
+*.log
+.DS_Store

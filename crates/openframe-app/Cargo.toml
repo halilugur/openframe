@@ -1,0 +1,31 @@
+[package]
+name = "openframe-app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "openframe"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+dirs.workspace = true
+uuid.workspace = true
+url.workspace = true
+
+openframe-project = { path = "../openframe-project" }
+openframe-core = { path = "../openframe-core" }
+openframe-cut = { path = "../openframe-cut" }
+openframe-ai = { path = "../openframe-ai" }
+openframe-mcp = { path = "../openframe-mcp" }

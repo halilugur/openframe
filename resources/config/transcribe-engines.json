@@ -1,0 +1,66 @@
+{
+  "read": "2026-11-17",
+  "source": "cloud-transcript-design.md 2.1 and 3, with the owner's rulings after WP0 (WP0-report.md)",
+  "order": ["elevenlabs", "openai", "gemini"],
+  "aligner": {
+    "model": "onnx-community/whisper-base_timestamped",
+    "dtype": "q8",
+    "bytes": 79641437,
+    "sizeMb": 77,
+    "maxPieceS": 30,
+    "snapToSpeech": true,
+    "pullBackS": 0.5,
+    "checks": { "emptySpeechS": 2, "uncoveredS": 3, "pileWindowS": 0.2 }
+  },
+  "hints": { "maxNames": 100, "maxChars": 50, "maxWords": 5, "forbidden": "<>{}[]\\" },
+  "prompts": {
+    "tr": "Türkçe konuşma. Sözleri söylendiği gibi yaz: dolgu sözcükleri, tekrarları ve yarım kalan cümleleri koru.",
+    "default": "Write the words exactly as they are said: keep filler words, repetitions and unfinished sentences."
+  },
+  "engines": {
+    "elevenlabs": {
+      "label": "ElevenLabs Scribe",
+      "keyName": "elevenlabs",
+      "model": "scribe_v3",
+      "fallbackModel": "scribe_v2",
+      "times": "own",
+      "pieces": "utterance",
+      "maxPieceS": 28,
+      "atOnce": 4,
+      "pricePerHourUsd": 0.2,
+      "hintsPerHourUsd": 0.05,
+      "billing": "seconds",
+      "speedX": 19,
+      "timeoutS": 120,
+      "seed": 7
+    },
+    "openai": {
+      "label": "OpenAI",
+      "keyName": "openai",
+      "model": "gpt-transcribe",
+      "times": "aligned",
+      "pieces": "utterance",
+      "maxPieceS": 28,
+      "atOnce": 8,
+      "pricePerHourUsd": 0.27,
+      "billing": "whole-seconds-per-request",
+      "speedX": 32,
+      "timeoutS": 120
+    },
+    "gemini": {
+      "label": "Google Gemini",
+      "keyName": "gemini",
+      "model": "gemini-3.5-transcribe",
+      "times": "aligned",
+      "pieces": "utterance",
+      "maxPieceS": 28,
+      "atOnce": 2,
+      "perMinute": 10,
+      "perDay": 100,
+      "pricePerHourUsd": 0.3,
+      "billing": "seconds",
+      "speedX": 10,
+      "timeoutS": 120
+    }
+  }
+}

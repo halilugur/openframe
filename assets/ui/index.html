@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' tauri: http://tauri.localhost; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' openframe-app: data: blob:; media-src 'self' openframe-app: blob:; font-src 'self' openframe-app: data:; connect-src 'self' openframe-app: ipc: http://ipc.localhost tauri: http://tauri.localhost; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <title>Openframe</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- START / WELCOME SCREEN -->
+    <section id="start-screen" class="start-screen">
+      <div class="start-card">
+        <div class="start-header">
+          <div class="brand-lockup">
+            <svg class="brand-logo-lg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="60" height="60" rx="15" fill="#0E121B" stroke="#283146" stroke-width="2"/>
+              <path d="M16 39V20C16 17.7909 17.7909 16 20 16H40" stroke="#E69156" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M48 25V44C48 46.2091 46.2091 48 44 48H24" stroke="#F5F7FA" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="32" cy="32" r="4" fill="#E69156" fill-opacity="0.9"/>
+            </svg>
+            <div class="brand-badge">OPENFRAME</div>
+          </div>
+          <h1>Stüdyo Video Editörü</h1>
+          <p class="muted">Saf Rust + Tauri v2 çekirdeği • VideoToolbox GPU hızlandırmalı • Lisanssız</p>
+        </div>
+
+        <div class="start-actions">
+          <button id="btn-start-new" class="btn btn-primary">
+            <span class="btn-title">+ Yeni Proje Oluştur</span>
+            <span class="btn-sub">Boş .opn zaman çizelgesi başlat</span>
+          </button>
+          <button id="btn-start-open" class="btn btn-secondary">
+            <span class="btn-title">Proje Aç (.opn)</span>
+            <span class="btn-sub">Diskten mevcut bir .opn dosyası seç</span>
+          </button>
+          <button id="btn-start-demo" class="btn btn-accent">
+            <span class="btn-title">★ Örnek Kısa Filmi Aç (Son Işık)</span>
+            <span class="btn-sub">7 sahneli 60fps kısa film • Orkestra + doğa sesi (.opn)</span>
+          </button>
+        </div>
+
+        <div class="start-bottom">
+          <div class="recent-box">
+            <div class="section-head">
+              <span>Son Projeler</span>
+              <span id="hw-badge" class="pill">Donanım taranıyor...</span>
+            </div>
+            <ul id="recent-list" class="recent-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN EDITOR WORKSPACE -->
+    <section id="editor-screen" class="editor-screen hidden">
+      <!-- TOP TOOLBAR -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="btn-home" class="icon-btn" title="Başlangıç Ekranı">
+            <svg class="brand-logo-sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M14 40V18C14 15.7909 15.7909 14 18 14H40" stroke="#E69156" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M50 24V46C50 48.2091 48.2091 50 46 50H24" stroke="#F5F7FA" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="32" cy="32" r="4.5" fill="#E69156"/>
+            </svg>
+          </button>
+          <div class="project-meta">
+            <span id="project-title" class="project-title">Adsız Proje</span>
+            <span id="save-badge" class="save-badge">Kaydedildi</span>
+          </div>
+          <div class="divider"></div>
+          <button id="btn-save" class="btn-sm">Kaydet</button>
+          <button id="btn-save-as" class="btn-sm">Farklı Kaydet</button>
+          <div class="divider"></div>
+          <button id="btn-undo" class="btn-sm" disabled>↶ Geri Al</button>
+          <button id="btn-redo" class="btn-sm" disabled>↷ Yinele</button>
+          <button id="btn-history" class="btn-sm">Geçmiş</button>
+        </div>
+
+        <div class="topbar-center">
+          <label class="field-inline">
+            <span>Sekans</span>
+            <select id="seq-select"></select>
+          </label>
+          <button id="btn-seq-new" class="btn-sm" title="Yeni Sekans">+</button>
+          <button id="btn-seq-rename" class="btn-sm" title="Yeniden Adlandır">✎</button>
+          <button id="btn-seq-del" class="btn-sm" title="Sekansı Sil">✕</button>
+          <div class="divider"></div>
+          <label class="field-inline">
+            <span>Biçim</span>
+            <select id="format-preset">
+              <option value="1920x1080">16:9 (1920×1080)</option>
+              <option value="1080x1920">9:16 (1080×1920)</option>
+              <option value="1080x1080">1:1 (1080×1080)</option>
+              <option value="1280x720">HD (1280×720)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="topbar-right">
+          <button id="btn-settings" class="btn-sm">⚙ Ayarlar &amp; MCP</button>
+          <button id="btn-export-open" class="btn btn-primary btn-sm-pad">Dışa Aktar</button>
+        </div>
+      </header>
+
+      <!-- MIDDLE 3-PANE AREA -->
+      <div class="workspace-main">
+        <!-- LEFT SIDEBAR -->
+        <aside class="left-pane">
+          <nav class="tabs" id="left-tabs">
+            <button class="tab active" data-tab="media">Medya</button>
+            <button class="tab" data-tab="text">Metin</button>
+            <button class="tab" data-tab="styles">Stiller</button>
+            <button class="tab" data-tab="sounds">Sesler</button>
+            <button class="tab" data-tab="captions">Altyazı</button>
+            <button class="tab" data-tab="studio-left">Stüdyo</button>
+            <button class="tab" data-tab="library">Kütüphane</button>
+          </nav>
+
+          <div class="pane-body">
+            <!-- MEDIA TAB -->
+            <div id="tab-media" class="tab-panel active">
+              <div class="panel-toolbar">
+                <button id="btn-import-media" class="btn btn-primary btn-block">+ Medya İçe Aktar</button>
+              </div>
+              <div id="media-list" class="media-grid"></div>
+            </div>
+
+            <!-- TRANSCRIPT / TEXT-CUT / TRANSLATION / TTS TAB -->
+            <div id="tab-text" class="tab-panel">
+              <div class="inspector-form">
+                <div class="btn-row">
+                  <button id="btn-transcribe" class="btn btn-primary btn-sm-pad">Deşifre Et</button>
+                  <button id="btn-cut-fillers" class="btn btn-secondary btn-sm-pad">Dolguları Kes</button>
+                </div>
+                <div class="btn-row">
+                  <button id="btn-remove-words" class="btn btn-secondary btn-sm-pad">Seçili Kelimeyi Sil</button>
+                  <button id="btn-retakes" class="btn btn-secondary btn-sm-pad">Tekrarları Bul</button>
+                </div>
+                <div id="transcript-chips" class="word-chips"><span class="hint-text">Deşifre için 'Deşifre Et' butonuna basın.</span></div>
+                <hr />
+                <div class="subhead">Çeviri &amp; Seslendirme (TTS)</div>
+                <div class="btn-row">
+                  <select id="tr-target-lang"><option value="en">İngilizce (EN)</option><option value="de">Almanca (DE)</option><option value="es">İspanyolca (ES)</option><option value="tr">Türkçe (TR)</option></select>
+                  <button id="btn-translate" class="btn btn-secondary btn-sm-pad">Çevir</button>
+                  <button id="btn-dub" class="btn btn-secondary btn-sm-pad">Dublaj</button>
+                </div>
+                <textarea id="tts-text" rows="2" placeholder="TTS seslendirme metni..."></textarea>
+                <button id="btn-tts-add" class="btn btn-secondary btn-sm-pad">A1'e Seslendirme Ekle (macOS / AI)</button>
+              </div>
+            </div>
+
+            <!-- STYLES & HYPERFRAMES TAB -->
+            <div id="tab-styles" class="tab-panel">
+              <div class="inspector-form">
+                <div class="subhead">HyperFrames Hareket Üreticisi</div>
+                <input id="hf-title" type="text" placeholder="Başlık (ör. SON IŞIK)" />
+                <div class="btn-row">
+                  <select id="hf-recipe"><option value="callout-list">Callout List</option><option value="quote">Quote Box</option><option value="stat-bars">Stat Bars</option><option value="steps">Steps</option></select>
+                  <button id="btn-hf-animate" class="btn btn-primary btn-sm-pad">V2'ye Üret</button>
+                </div>
+                <hr />
+                <div class="panel-toolbar">
+                  <input id="style-search" type="search" placeholder="Stil ara (ör. neon, bauhaus)..." />
+                  <select id="style-cat">
+                    <option value="">Tüm Kategoriler</option>
+                  </select>
+                </div>
+                <div id="styles-list" class="styles-grid"></div>
+              </div>
+            </div>
+
+            <!-- SOUNDS SFX LIBRARY TAB -->
+            <div id="tab-sounds" class="tab-panel">
+              <div class="inspector-form">
+                <input id="sound-search" type="search" placeholder="Ses ara (whoosh, click, boom)..." />
+                <div class="btn-row">
+                  <button id="btn-sfx-whoosh" class="btn-xs">✨ Whoosh Üret</button>
+                  <button id="btn-sfx-boom" class="btn-xs">🥁 Boom Üret</button>
+                </div>
+                <div id="sounds-catalog" style="max-height:360px;overflow-y:auto"></div>
+              </div>
+            </div>
+
+            <!-- CAPTIONS TAB -->
+            <div id="tab-captions" class="tab-panel">
+              <div class="inspector-form">
+                <div class="btn-row">
+                  <button id="btn-cap-import" class="btn btn-secondary btn-sm-pad">.SRT Yükle</button>
+                  <button id="btn-cap-vtt" class="btn btn-secondary btn-sm-pad">.VTT Üret</button>
+                </div>
+                <label>Altyazı Max Kelime<input id="cap-max-words" type="number" min="2" max="14" value="7" /></label>
+                <p class="hint-text">Altyazı görünümleri (captionLooks):</p>
+                <div id="captions-list" class="captions-grid"></div>
+              </div>
+            </div>
+
+            <!-- STUDIO / MULTICAM / CAMERA / RECORD TAB -->
+            <div id="tab-studio-left" class="tab-panel">
+              <div class="inspector-form">
+                <div class="subhead">Çoklu Kamera (Multicam) &amp; Ses</div>
+                <div class="btn-row">
+                  <button id="btn-mc-follow" class="btn btn-secondary btn-sm-pad">Konuşmacı Takibi</button>
+                  <button id="btn-mc-sync" class="btn btn-secondary btn-sm-pad">Mikrofon Eşle</button>
+                </div>
+                <label>Kamera PiP Yerleşimi
+                  <select id="cam-layout">
+                    <option value="pip-bottom-right">Sağ Alt PiP</option>
+                    <option value="pip-bottom-left">Sol Alt PiP</option>
+                    <option value="split-vertical">Dikey Bölünmüş</option>
+                    <option value="full">Tam Ekran</option>
+                  </select>
+                </label>
+                <hr />
+                <div class="subhead">Ekran Kaydı &amp; Otomatik Zoom</div>
+                <div class="btn-row">
+                  <button id="btn-screen-zoom" class="btn btn-secondary btn-sm-pad">Akıllı Zoom Bul</button>
+                  <button id="btn-speed-waits" class="btn btn-secondary btn-sm-pad">Sessizliği Hızlandır</button>
+                </div>
+                <div class="btn-row">
+                  <button id="btn-open-mirror" class="btn btn-secondary btn-sm-pad">🖥 Mirror Pencere</button>
+                  <button id="btn-open-recbar" class="btn btn-primary btn-sm-pad">⏺ Kayıt Çubuğu</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- LIBRARY TAB -->
+            <div id="tab-library" class="tab-panel">
+              <div class="lib-section">
+                <div class="lib-head">
+                  <span>Başlık Önayarları</span>
+                  <button id="btn-add-title-preset" class="btn-xs">+</button>
+                </div>
+                <ul id="title-presets-list" class="compact-list"></ul>
+              </div>
+              <div class="lib-section">
+                <div class="lib-head">
+                  <span>Kullanıcı Fontları</span>
+                  <button id="btn-add-font" class="btn-xs">+ Font</button>
+                </div>
+                <ul id="fonts-list" class="compact-list"></ul>
+              </div>
+              <div class="lib-section">
+                <div class="lib-head">
+                  <span>Dahili Sesler</span>
+                </div>
+                <ul id="sounds-list" class="compact-list"></ul>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- CENTER VIDEO STAGE -->
+        <main class="stage-pane">
+          <div class="stage-viewport">
+            <div id="stage-canvas" class="stage-canvas">
+              <video id="stage-video" class="stage-video" playsinline preload="auto" crossorigin="anonymous"></video>
+              <video id="stage-video-b" class="stage-video" playsinline preload="auto" crossorigin="anonymous"></video>
+              <img id="stage-overlay-v2" class="stage-overlay hidden" alt="" />
+              <img id="stage-overlay-v3" class="stage-overlay hidden" alt="" />
+              <audio id="stage-audio" preload="auto" crossorigin="anonymous"></audio>
+              <audio id="stage-voice" preload="auto" crossorigin="anonymous"></audio>
+              <div id="stage-guides" class="stage-guides hidden"></div>
+              <div id="stage-empty" class="stage-empty">
+                <p>Önizleme için zaman çizelgesine video ekleyin</p>
+              </div>
+              <div id="stage-marker-hud" class="marker-hud"></div>
+            </div>
+          </div>
+
+          <div class="transport-bar">
+            <div class="transport-left">
+              <button id="btn-jump-start" class="icon-btn" title="Başa Sar (Home)">⏮</button>
+              <button id="btn-step-back" class="icon-btn" title="1 Kare Geri">◀</button>
+              <button id="btn-play" class="icon-btn play-btn" title="Oynat / Duraklat (Space)">▶</button>
+              <button id="btn-step-fwd" class="icon-btn" title="1 Kare İleri">▶|</button>
+              <button id="btn-loop" class="btn-xs" title="Döngü">↻ Döngü</button>
+            </div>
+            <div class="transport-center">
+              <span id="timecode" class="timecode">00:00.00 / 00:00.00</span>
+            </div>
+            <div class="transport-right">
+              <button id="btn-razor" class="btn-sm" title="Playhead Noktasından Böl (B)">✂ Böl</button>
+              <button id="btn-add-marker" class="btn-sm" title="İşaretçi Ekle (M)">⚑ İşaretçi</button>
+              <button id="btn-close-gaps" class="btn-sm">Boşlukları Kapat</button>
+              <label class="vol-wrap">
+                <span>🔊</span>
+                <input id="master-vol" type="range" min="0" max="1" step="0.05" value="0.85" />
+              </label>
+            </div>
+          </div>
+        </main>
+
+        <!-- RIGHT INSPECTOR -->
+        <aside class="right-pane">
+          <nav class="tabs" id="right-tabs">
+            <button class="tab active" data-tab="clip">Klip</button>
+            <button class="tab" data-tab="project">Proje</button>
+            <button class="tab" data-tab="markers">İşaretçiler</button>
+            <button class="tab" data-tab="studio">AI &amp; DSP</button>
+          </nav>
+
+          <div class="pane-body">
+            <!-- CLIP INSPECTOR -->
+            <div id="tab-clip" class="tab-panel active">
+              <div id="clip-none" class="hint-text">Düzenlemek için zaman çizelgesinden bir klip seçin.</div>
+              <div id="clip-form" class="inspector-form hidden">
+                <div class="kv-row"><span>Klip</span><strong id="insp-clip-name">—</strong></div>
+                <div class="kv-row"><span>Kanal</span><strong id="insp-clip-track">—</strong></div>
+                <div class="form-grid">
+                  <label>Konum (s)<input id="insp-at" type="number" step="0.05" min="0" /></label>
+                  <label>Giriş (inS)<input id="insp-in" type="number" step="0.05" min="0" /></label>
+                  <label>Çıkış (outS)<input id="insp-out" type="number" step="0.05" min="0.05" /></label>
+                  <label>Hız (x)<input id="insp-speed" type="number" step="0.1" min="0.1" max="16" /></label>
+                  <label>Ses (dB)<input id="insp-gain" type="number" step="1" min="-60" max="24" /></label>
+                  <label class="chk-row"><input id="insp-muted" type="checkbox" /> Sessiz</label>
+                </div>
+                <hr />
+                <div class="subhead">Dönüşüm (Transform)</div>
+                <div class="form-grid">
+                  <label>Opaklık<input id="insp-op" type="range" min="0" max="1" step="0.05" /></label>
+                  <label>Ölçek<input id="insp-scale" type="range" min="0.1" max="3" step="0.05" /></label>
+                  <label>X Konum<input id="insp-x" type="range" min="-1" max="1" step="0.02" /></label>
+                  <label>Y Konum<input id="insp-y" type="range" min="-1" max="1" step="0.02" /></label>
+                  <label>Döndür (°)<input id="insp-rot" type="range" min="-180" max="180" step="1" /></label>
+                </div>
+                <hr />
+                <div class="subhead">Animasyon &amp; Geçiş</div>
+                <div class="form-grid">
+                  <label style="grid-column: span 2">Stil
+                    <select id="insp-anim">
+                      <option value="slide-up">Yukarı Kaydır + Belir (slide-up)</option>
+                      <option value="slide-left">Soldan Kaydır + Belir (slide-left)</option>
+                      <option value="fade">Yumuşak Belir (fade)</option>
+                      <option value="zoom-in">Odak Yaklaş (zoom-in)</option>
+                      <option value="none">Yok / Keskin (none)</option>
+                    </select>
+                  </label>
+                  <label>Giriş (s)<input id="insp-fade-in" type="number" step="0.05" min="0" max="3" /></label>
+                  <label>Çıkış (s)<input id="insp-fade-out" type="number" step="0.05" min="0" max="3" /></label>
+                </div>
+                <hr />
+                <div class="subhead">Renk Tekerleri (Lift / Gamma / Gain) &amp; .cube LUT</div>
+                <div class="wheels-row">
+                  <div class="wheel-wrap"><canvas id="wheel-lift" class="color-wheel" width="68" height="68"></canvas><span>Lift</span></div>
+                  <div class="wheel-wrap"><canvas id="wheel-gamma" class="color-wheel" width="68" height="68"></canvas><span>Gamma</span></div>
+                  <div class="wheel-wrap"><canvas id="wheel-gain" class="color-wheel" width="68" height="68"></canvas><span>Gain</span></div>
+                </div>
+                <div class="form-grid">
+                  <label style="grid-column: span 2">Sinema LUT Profili
+                    <select id="insp-lut-preset">
+                      <option value="">Yok / Ham</option>
+                      <option value="kodak-2383">Kodak 2383 Cinema Print</option>
+                      <option value="golden-hour">Golden Hour Dawn</option>
+                      <option value="nordic-slate">Nordic Slate</option>
+                      <option value="noir-bw">Silver Gelatin Noir</option>
+                    </select>
+                  </label>
+                  <label>Kontrast<input id="insp-contrast" type="range" min="0.6" max="1.6" step="0.02" value="1" /></label>
+                  <label>Doygunluk<input id="insp-sat" type="range" min="0" max="1.8" step="0.02" value="1" /></label>
+                  <label>Pozlama<input id="insp-exp" type="range" min="-0.3" max="0.3" step="0.02" value="0" /></label>
+                  <label>Vinyet<input id="insp-vig" type="range" min="0" max="0.8" step="0.05" value="0" /></label>
+                </div>
+                <div class="btn-row">
+                  <button id="btn-ai-grade" class="btn btn-secondary btn-sm-pad">✨ AI Otomatik Renk</button>
+                  <button id="btn-clip-stabilize" class="btn btn-secondary btn-sm-pad">Stabilize Et</button>
+                </div>
+                <div class="btn-row">
+                  <button id="btn-face-blur" class="btn btn-secondary btn-sm-pad">Yüz Bul &amp; Blur</button>
+                  <button id="btn-person-mask" class="btn btn-secondary btn-sm-pad">Kişi Maskesi</button>
+                </div>
+                <div class="btn-row">
+                  <button id="btn-apply-clip" class="btn btn-primary btn-sm-pad">Uygula</button>
+                  <button id="btn-del-clip" class="btn btn-danger btn-sm-pad">Klibi Sil</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- PROJECT INSPECTOR -->
+            <div id="tab-project" class="tab-panel">
+              <div class="inspector-form">
+                <div class="form-grid">
+                  <label>Genişlik (px)<input id="proj-w" type="number" min="16" max="8192" /></label>
+                  <label>Yükseklik (px)<input id="proj-h" type="number" min="16" max="8192" /></label>
+                  <label>FPS<input id="proj-fps" type="number" min="1" max="240" /></label>
+                  <label class="chk-row"><input id="proj-guides-on" type="checkbox" /> 3×3 Kılavuz Çizgileri</label>
+                </div>
+                <button id="btn-apply-shape" class="btn btn-primary btn-sm-pad">Tuval Boyutunu Uygula</button>
+              </div>
+            </div>
+
+            <!-- MARKERS INSPECTOR -->
+            <div id="tab-markers" class="tab-panel">
+              <div class="panel-toolbar">
+                <button id="btn-marker-here" class="btn btn-secondary btn-block">+ Playhead'e İşaretçi Ekle</button>
+              </div>
+              <ul id="markers-list" class="compact-list"></ul>
+            </div>
+
+            <!-- AI, BEATS, AUDIO DSP & CAPTIONS TAB -->
+            <div id="tab-studio" class="tab-panel">
+              <div class="inspector-form">
+                <div class="subhead">Openframe AI Asistan</div>
+                <textarea id="ai-prompt" rows="3" placeholder="Ör: Kodak LUT uygula, ritim bul, boşlukları kapat..."></textarea>
+                <button id="btn-ai-send" class="btn btn-primary btn-sm-pad">Asistana Sor / Uygula</button>
+                <div id="ai-reply" class="hint-text">Yerel veya Keychain LLM ile kurgu komutları çalıştırın.</div>
+                <hr />
+                <div class="subhead">Otomatik Analiz &amp; Ses DSP</div>
+                <div class="btn-row">
+                  <button id="btn-find-beats" class="btn btn-secondary btn-sm-pad">♪ Ritim Bul</button>
+                  <button id="btn-dsp-duck" class="btn btn-secondary btn-sm-pad">Ducking + EQ</button>
+                </div>
+                <hr />
+                <div class="subhead">B-Roll, Shorts, Altyazı &amp; Tanı</div>
+                <div class="btn-row">
+                  <button id="btn-suggest-broll" class="btn btn-secondary btn-sm-pad">B-Roll Öner</button>
+                  <button id="btn-find-shorts" class="btn btn-secondary btn-sm-pad">Shorts Bul</button>
+                </div>
+                <div class="btn-row">
+                  <button id="btn-export-srt" class="btn btn-secondary btn-sm-pad">.SRT Üret</button>
+                  <button id="btn-missing-check" class="btn btn-secondary btn-sm-pad">Kayıp Medya</button>
+                </div>
+                <button id="btn-gate-auto" class="btn btn-secondary btn-sm-pad">Auto Noise Gate (dB)</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- BOTTOM MULTI-TRACK TIMELINE -->
+      <section class="timeline-pane">
+        <div class="timeline-toolbar">
+          <div class="tl-left">
+            <button id="btn-add-vtrack" class="btn-xs">+ Video</button>
+            <button id="btn-add-atrack" class="btn-xs">+ Ses</button>
+            <button id="btn-tl-ripple" class="btn-xs" title="Ripple Sil">Ripple Sil</button>
+            <button id="btn-tl-reverse" class="btn-xs" title="Ters Oynat">⇄ Ters</button>
+            <button id="btn-tl-freeze" class="btn-xs" title="Kare Dondur">❄ Dondur</button>
+            <button id="btn-tl-xfade" class="btn-xs" title="Crossfade Ekle">⧓ Crossfade</button>
+            <button id="btn-tl-nest" class="btn-xs" title="Sekans İçine Al">◫ Nest</button>
+          </div>
+          <div class="tl-right">
+            <label class="vol-wrap">
+              <span>Yakınlaştırma</span>
+              <input id="tl-zoom" type="range" min="30" max="220" value="80" />
+            </label>
+          </div>
+        </div>
+        <div class="timeline-scroll" id="timeline-scroll">
+          <div class="timeline-grid" id="timeline-grid">
+            <div class="ruler-corner">Kanallar</div>
+            <div class="ruler-bar" id="ruler-bar"></div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- EXPORT MODAL -->
+    <div id="modal-export" class="modal hidden">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h2>Videoyu Dışa Aktar</h2>
+          <button class="icon-btn modal-close" data-close="modal-export">✕</button>
+        </div>
+        <div class="modal-body">
+          <label>Çıktı Dosyası
+            <div class="input-with-btn">
+              <input id="exp-path" type="text" readonly placeholder="Hedef MP4 seçin..." />
+              <button id="btn-exp-browse" class="btn-sm">Seç...</button>
+            </div>
+          </label>
+          <div class="form-grid">
+            <label>Video Kodlayıcı
+              <select id="exp-codec">
+                <option value="hw">Donanım H.264 (VideoToolbox)</option>
+                <option value="hevc">Donanım HEVC (VideoToolbox)</option>
+                <option value="x264">Yazılım H.264 (libx264)</option>
+              </select>
+            </label>
+            <label>Sahne Geçişi (Crossfade)
+              <select id="exp-xfade">
+                <option value="0.4">Yumuşak Geçiş (0.4s)</option>
+                <option value="0">Keskin Geçiş (0.0s)</option>
+                <option value="0.7">Uzun Geçiş (0.7s)</option>
+              </select>
+            </label>
+            <label>Ses Bit Hızı
+              <select id="exp-abitrate">
+                <option value="192k">192 kbps AAC</option>
+                <option value="320k">320 kbps AAC</option>
+              </select>
+            </label>
+          </div>
+          <div id="exp-status" class="status-box hidden"></div>
+        </div>
+        <div class="modal-foot">
+          <button id="btn-exp-gif" class="btn btn-secondary">GIF Üret</button>
+          <button id="btn-exp-cover" class="btn btn-secondary">Kapak PNG</button>
+          <button id="btn-exp-reveal" class="btn btn-secondary hidden">Finder'da Göster</button>
+          <button id="btn-exp-open" class="btn btn-secondary hidden">Oynatıcıda Aç</button>
+          <button id="btn-exp-run" class="btn btn-primary">Dışa Aktarmayı Başlat</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SETTINGS & MCP MODAL -->
+    <div id="modal-settings" class="modal hidden">
+      <div class="modal-card modal-wide">
+        <div class="modal-head">
+          <h2>Ayarlar, AI Anahtarları &amp; MCP</h2>
+          <button class="icon-btn modal-close" data-close="modal-settings">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="settings-cols">
+            <div>
+              <h3>Genel Ayarlar</h3>
+              <div class="form-grid">
+                <label>Dil
+                  <select id="set-lang">
+                    <option value="auto">Otomatik</option>
+                    <option value="tr">Türkçe</option>
+                    <option value="en">English</option>
+                  </select>
+                </label>
+                <label>Önbellek Limiti (GB)
+                  <input id="set-cache" type="number" min="1" max="2000" />
+                </label>
+                <label>AI Sağlayıcı
+                  <select id="set-provider"></select>
+                </label>
+                <label>Model
+                  <input id="set-model" type="text" />
+                </label>
+              </div>
+              <button id="btn-save-settings" class="btn btn-primary btn-sm-pad">Ayarları Kaydet</button>
+
+              <h3 style="margin-top:16px">OS Keychain API Anahtarları</h3>
+              <div class="key-row">
+                <select id="key-name">
+                  <option value="anthropic">anthropic</option>
+                  <option value="openai">openai</option>
+                  <option value="gemini">gemini</option>
+                  <option value="elevenlabs">elevenlabs</option>
+                  <option value="openrouter">openrouter</option>
+                </select>
+                <input id="key-value" type="password" placeholder="API anahtarı..." />
+                <button id="btn-key-save" class="btn-sm">Kaydet</button>
+                <button id="btn-key-del" class="btn-sm">Sil</button>
+              </div>
+              <div id="key-status" class="hint-text"></div>
+            </div>
+
+            <div>
+              <h3>Yerel MCP Sunucusu</h3>
+              <label class="chk-row"><input id="mcp-enabled" type="checkbox" /> MCP Aktif</label>
+              <div class="kv-row"><span>Port</span><strong id="mcp-port">—</strong></div>
+              <div class="kv-row"><span>URL</span><strong id="mcp-url">—</strong></div>
+              <button id="btn-mcp-renew" class="btn btn-secondary btn-sm-pad">Token Yenile</button>
+              <label style="margin-top:10px">Claude Desktop Yapılandırması
+                <textarea id="mcp-config-text" rows="7" readonly></textarea>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HISTORY DRAWER -->
+    <div id="modal-history" class="modal hidden">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h2>Düzenleme Geçmişi</h2>
+          <button class="icon-btn modal-close" data-close="modal-history">✕</button>
+        </div>
+        <div class="modal-body">
+          <ul id="history-list" class="compact-list"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <!-- SECONDARY WINDOW SHELLS (#mirror / #recbar) -->
+  <div id="mirror-shell" class="mirror-root hidden">
+    <video id="mirror-video" playsinline muted></video>
+    <div id="mirror-hud" class="mirror-hud">00:00.00</div>
+  </div>
+  <div id="recbar-shell" class="recbar-root hidden">
+    <select id="rec-video-src" style="flex:1"></select>
+    <select id="rec-audio-src" style="flex:1"></select>
+    <span id="rec-timer" class="recbar-timer">00:00</span>
+    <button id="btn-rec-toggle" class="btn btn-primary btn-sm-pad">● Kaydet</button>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

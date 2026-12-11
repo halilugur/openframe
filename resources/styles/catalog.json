@@ -1,0 +1,1882 @@
+{
+  "beyaz-tahta": {
+    "category": "handmade",
+    "mood": [
+      "calm",
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "education",
+      "explainer"
+    ],
+    "new": false
+  },
+  "cam-arayuz": {
+    "category": "tech",
+    "mood": [
+      "futuristic",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "explainer",
+      "data"
+    ],
+    "new": false
+  },
+  "flat-infografik": {
+    "category": "flat",
+    "mood": [
+      "calm",
+      "serious"
+    ],
+    "palette": "colorful",
+    "use": [
+      "data",
+      "explainer",
+      "education"
+    ],
+    "new": false
+  },
+  "gazete-editoryal": {
+    "category": "editorial",
+    "mood": [
+      "serious"
+    ],
+    "palette": "light",
+    "use": [
+      "news",
+      "story"
+    ],
+    "new": false
+  },
+  "izometrik": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "product",
+      "education"
+    ],
+    "new": false
+  },
+  "kagit-kesik": {
+    "category": "handmade",
+    "mood": [
+      "warm",
+      "calm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": false
+  },
+  "kil-lacivert": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "fun",
+      "warm"
+    ],
+    "palette": "dark",
+    "use": [
+      "explainer",
+      "story",
+      "product"
+    ],
+    "new": false
+  },
+  "kinetik-tipografi": {
+    "category": "minimal",
+    "mood": [
+      "energetic",
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "explainer",
+      "news"
+    ],
+    "new": false
+  },
+  "kolaj-halftone": {
+    "category": "editorial",
+    "mood": [
+      "energetic",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "news"
+    ],
+    "new": false
+  },
+  "retro-risograf": {
+    "category": "retro",
+    "mood": [
+      "fun",
+      "warm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": false
+  },
+  "teknik-cizim": {
+    "category": "tech",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "education",
+      "explainer",
+      "product"
+    ],
+    "new": false
+  },
+  "yumusak-3d": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "fun"
+    ],
+    "palette": "pastel",
+    "use": [
+      "explainer",
+      "product",
+      "education"
+    ],
+    "new": true
+  },
+  "sisirme-vinil": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "product",
+      "story"
+    ],
+    "new": true
+  },
+  "krom-sivi": {
+    "category": "3d",
+    "mood": [
+      "futuristic",
+      "luxury"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "explainer"
+    ],
+    "new": true
+  },
+  "seramik-sir": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "warm",
+      "luxury"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "product",
+      "explainer"
+    ],
+    "new": true
+  },
+  "low-poly": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "futuristic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "story"
+    ],
+    "new": true
+  },
+  "voksel": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "education",
+      "explainer",
+      "data"
+    ],
+    "new": true
+  },
+  "minyatur-diorama": {
+    "category": "3d",
+    "mood": [
+      "warm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "buzlu-akrilik": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "futuristic"
+    ],
+    "palette": "light",
+    "use": [
+      "product",
+      "data",
+      "explainer"
+    ],
+    "new": true
+  },
+  "mermer-altin": {
+    "category": "3d",
+    "mood": [
+      "luxury",
+      "calm",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "story"
+    ],
+    "new": true
+  },
+  "suluboya": {
+    "category": "illustration",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "pastel",
+    "use": [
+      "story",
+      "education",
+      "explainer"
+    ],
+    "new": true
+  },
+  "karakalem": {
+    "category": "illustration",
+    "mood": [
+      "calm",
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "education",
+      "explainer",
+      "story"
+    ],
+    "new": true
+  },
+  "murekkep-firca": {
+    "category": "illustration",
+    "mood": [
+      "calm",
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "gravur": {
+    "category": "illustration",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "mono",
+    "use": [
+      "education",
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "resimli-kitap": {
+    "category": "illustration",
+    "mood": [
+      "warm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "education"
+    ],
+    "new": true
+  },
+  "cizgi-roman": {
+    "category": "illustration",
+    "mood": [
+      "energetic",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "manga-tram": {
+    "category": "illustration",
+    "mood": [
+      "energetic",
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "botanik-levha": {
+    "category": "illustration",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "light",
+    "use": [
+      "education",
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "linol-baski": {
+    "category": "illustration",
+    "mood": [
+      "warm",
+      "serious"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "news",
+      "explainer"
+    ],
+    "new": true
+  },
+  "bauhaus-geometri": {
+    "category": "flat",
+    "mood": [
+      "serious",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "data"
+    ],
+    "new": true
+  },
+  "duz-karakter": {
+    "category": "flat",
+    "mood": [
+      "fun",
+      "warm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "cizgi-ikon": {
+    "category": "flat",
+    "mood": [
+      "calm",
+      "serious"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "product",
+      "education"
+    ],
+    "new": true
+  },
+  "pastel-vektor": {
+    "category": "flat",
+    "mood": [
+      "calm",
+      "fun"
+    ],
+    "palette": "pastel",
+    "use": [
+      "explainer",
+      "education",
+      "story"
+    ],
+    "new": true
+  },
+  "gradyan-akis": {
+    "category": "flat",
+    "mood": [
+      "calm",
+      "futuristic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "product",
+      "explainer",
+      "data"
+    ],
+    "new": true
+  },
+  "duotone": {
+    "category": "flat",
+    "mood": [
+      "energetic",
+      "serious"
+    ],
+    "palette": "colorful",
+    "use": [
+      "news",
+      "explainer",
+      "story"
+    ],
+    "new": true
+  },
+  "flat-harita": {
+    "category": "flat",
+    "mood": [
+      "calm",
+      "serious"
+    ],
+    "palette": "light",
+    "use": [
+      "news",
+      "data",
+      "education"
+    ],
+    "new": true
+  },
+  "uzun-golge": {
+    "category": "flat",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "pikto-sistem": {
+    "category": "flat",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "data",
+      "news",
+      "education"
+    ],
+    "new": true
+  },
+  "isvicre-grid": {
+    "category": "editorial",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "news",
+      "data",
+      "explainer"
+    ],
+    "new": true
+  },
+  "dergi-kapak": {
+    "category": "editorial",
+    "mood": [
+      "luxury",
+      "serious"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "product",
+      "news"
+    ],
+    "new": true
+  },
+  "akademik-makale": {
+    "category": "editorial",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "education",
+      "data",
+      "news"
+    ],
+    "new": true
+  },
+  "somon-finans": {
+    "category": "editorial",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "data",
+      "news",
+      "explainer"
+    ],
+    "new": true
+  },
+  "brutalist": {
+    "category": "editorial",
+    "mood": [
+      "energetic",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "news",
+      "explainer",
+      "product"
+    ],
+    "new": true
+  },
+  "kanit-panosu": {
+    "category": "editorial",
+    "mood": [
+      "serious",
+      "warm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "news",
+      "explainer"
+    ],
+    "new": true
+  },
+  "haber-bulteni": {
+    "category": "editorial",
+    "mood": [
+      "serious",
+      "energetic"
+    ],
+    "palette": "dark",
+    "use": [
+      "news",
+      "data"
+    ],
+    "new": true
+  },
+  "eski-atlas": {
+    "category": "editorial",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "education",
+      "news"
+    ],
+    "new": true
+  },
+  "daktilo-dosya": {
+    "category": "editorial",
+    "mood": [
+      "serious"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "news",
+      "explainer"
+    ],
+    "new": true
+  },
+  "vhs-kaset": {
+    "category": "retro",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "seksenler-gunbatimi": {
+    "category": "retro",
+    "mood": [
+      "energetic",
+      "fun"
+    ],
+    "palette": "neon",
+    "use": [
+      "story",
+      "explainer",
+      "product"
+    ],
+    "new": true
+  },
+  "piksel-8bit": {
+    "category": "retro",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "education",
+      "explainer",
+      "story"
+    ],
+    "new": true
+  },
+  "yetmisler-groove": {
+    "category": "retro",
+    "mood": [
+      "warm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "orta-yuzyil": {
+    "category": "retro",
+    "mood": [
+      "warm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "product",
+      "story"
+    ],
+    "new": true
+  },
+  "sessiz-film": {
+    "category": "retro",
+    "mood": [
+      "fun",
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "polaroid-album": {
+    "category": "retro",
+    "mood": [
+      "warm",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "y2k-krom": {
+    "category": "retro",
+    "mood": [
+      "fun",
+      "futuristic"
+    ],
+    "palette": "pastel",
+    "use": [
+      "product",
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "eski-masaustu": {
+    "category": "retro",
+    "mood": [
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "product",
+      "education"
+    ],
+    "new": true
+  },
+  "neon-siber": {
+    "category": "tech",
+    "mood": [
+      "futuristic",
+      "energetic"
+    ],
+    "palette": "neon",
+    "use": [
+      "explainer",
+      "story",
+      "product"
+    ],
+    "new": true
+  },
+  "hologram-hud": {
+    "category": "tech",
+    "mood": [
+      "futuristic",
+      "serious"
+    ],
+    "palette": "neon",
+    "use": [
+      "product",
+      "data",
+      "explainer"
+    ],
+    "new": true
+  },
+  "veri-paneli": {
+    "category": "tech",
+    "mood": [
+      "serious",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "data",
+      "product",
+      "news"
+    ],
+    "new": true
+  },
+  "devre-karti": {
+    "category": "tech",
+    "mood": [
+      "futuristic",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "kod-editoru": {
+    "category": "tech",
+    "mood": [
+      "serious",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "education",
+      "explainer",
+      "product"
+    ],
+    "new": true
+  },
+  "ag-dugumleri": {
+    "category": "tech",
+    "mood": [
+      "futuristic",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "data",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "yapay-zeka-isiltisi": {
+    "category": "tech",
+    "mood": [
+      "futuristic",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "explainer"
+    ],
+    "new": true
+  },
+  "gorev-kontrol": {
+    "category": "tech",
+    "mood": [
+      "serious",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "data",
+      "explainer",
+      "news"
+    ],
+    "new": true
+  },
+  "uygulama-vitrini": {
+    "category": "tech",
+    "mood": [
+      "calm",
+      "futuristic"
+    ],
+    "palette": "light",
+    "use": [
+      "product",
+      "explainer"
+    ],
+    "new": true
+  },
+  "kara-tahta": {
+    "category": "handmade",
+    "mood": [
+      "warm",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "education",
+      "explainer"
+    ],
+    "new": true
+  },
+  "kece-dunya": {
+    "category": "handmade",
+    "mood": [
+      "warm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "education",
+      "explainer"
+    ],
+    "new": true
+  },
+  "orgu-yun": {
+    "category": "handmade",
+    "mood": [
+      "warm",
+      "calm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "origami": {
+    "category": "handmade",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "education",
+      "story"
+    ],
+    "new": true
+  },
+  "karton-zanaat": {
+    "category": "handmade",
+    "mood": [
+      "fun",
+      "warm"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "defter-karalama": {
+    "category": "handmade",
+    "mood": [
+      "fun",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "education",
+      "explainer"
+    ],
+    "new": true
+  },
+  "yapiskan-not": {
+    "category": "handmade",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "nakis": {
+    "category": "handmade",
+    "mood": [
+      "warm",
+      "calm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "stop-motion": {
+    "category": "handmade",
+    "mood": [
+      "fun",
+      "warm"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "product",
+      "story"
+    ],
+    "new": true
+  },
+  "film-noir": {
+    "category": "cinematic",
+    "mood": [
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "story",
+      "news"
+    ],
+    "new": true
+  },
+  "altin-saat": {
+    "category": "cinematic",
+    "mood": [
+      "warm",
+      "calm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "product"
+    ],
+    "new": true
+  },
+  "jenerik": {
+    "category": "cinematic",
+    "mood": [
+      "serious",
+      "energetic"
+    ],
+    "palette": "dark",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "duman-isik": {
+    "category": "cinematic",
+    "mood": [
+      "serious",
+      "luxury"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "story"
+    ],
+    "new": true
+  },
+  "gece-sehir": {
+    "category": "cinematic",
+    "mood": [
+      "calm",
+      "luxury"
+    ],
+    "palette": "dark",
+    "use": [
+      "story",
+      "product",
+      "news"
+    ],
+    "new": true
+  },
+  "epik-fragman": {
+    "category": "cinematic",
+    "mood": [
+      "energetic",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "story",
+      "product"
+    ],
+    "new": true
+  },
+  "derin-uzay": {
+    "category": "cinematic",
+    "mood": [
+      "calm",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "education",
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "sahne-spot": {
+    "category": "cinematic",
+    "mood": [
+      "luxury",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "story",
+      "product"
+    ],
+    "new": true
+  },
+  "siluet-gunbatimi": {
+    "category": "cinematic",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "mono-minimal": {
+    "category": "minimal",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "mono",
+    "use": [
+      "explainer",
+      "news",
+      "data"
+    ],
+    "new": true
+  },
+  "zen-kagit": {
+    "category": "minimal",
+    "mood": [
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "tek-cizgi": {
+    "category": "minimal",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "story",
+      "product"
+    ],
+    "new": true
+  },
+  "iskandinav": {
+    "category": "minimal",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "pastel",
+    "use": [
+      "explainer",
+      "product",
+      "education"
+    ],
+    "new": true
+  },
+  "karanlik-luks": {
+    "category": "minimal",
+    "mood": [
+      "luxury",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "story"
+    ],
+    "new": true
+  },
+  "sessiz-gri": {
+    "category": "minimal",
+    "mood": [
+      "calm",
+      "luxury"
+    ],
+    "palette": "light",
+    "use": [
+      "product",
+      "data",
+      "explainer"
+    ],
+    "new": true
+  },
+  "buyuk-rakam": {
+    "category": "minimal",
+    "mood": [
+      "serious",
+      "energetic"
+    ],
+    "palette": "light",
+    "use": [
+      "data",
+      "news",
+      "explainer"
+    ],
+    "new": true
+  },
+  "negatif-alan": {
+    "category": "minimal",
+    "mood": [
+      "calm",
+      "fun"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "story",
+      "product"
+    ],
+    "new": true
+  },
+  "sicak-bej": {
+    "category": "minimal",
+    "mood": [
+      "warm",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "product",
+      "explainer"
+    ],
+    "new": true
+  },
+  "memphis-desen": {
+    "category": "playful",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "product",
+      "story"
+    ],
+    "new": true
+  },
+  "cikartma": {
+    "category": "playful",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "product",
+      "education"
+    ],
+    "new": true
+  },
+  "seker-pastel": {
+    "category": "playful",
+    "mood": [
+      "fun",
+      "warm"
+    ],
+    "palette": "pastel",
+    "use": [
+      "story",
+      "product",
+      "education"
+    ],
+    "new": true
+  },
+  "lastik-kol": {
+    "category": "playful",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "doodle-pop": {
+    "category": "playful",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "story"
+    ],
+    "new": true
+  },
+  "jole": {
+    "category": "playful",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "product",
+      "explainer",
+      "story"
+    ],
+    "new": true
+  },
+  "oyun-arayuzu": {
+    "category": "playful",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "education",
+      "explainer",
+      "product"
+    ],
+    "new": true
+  },
+  "grafiti": {
+    "category": "playful",
+    "mood": [
+      "energetic",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer",
+      "news"
+    ],
+    "new": true
+  },
+  "low-poly-3d": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "story"
+    ],
+    "new": true
+  },
+  "acilir-kitap": {
+    "category": "3d",
+    "mood": [
+      "warm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "yumusak-kil-3d": {
+    "category": "3d",
+    "mood": [
+      "warm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "kucuk-diorama-3d": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "mavi-kopya-3d": {
+    "category": "3d",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "spot-sahne-3d": {
+    "category": "3d",
+    "mood": [
+      "warm",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "story",
+      "explainer",
+      "news"
+    ],
+    "new": true
+  },
+  "neon-tabela-3d": {
+    "category": "3d",
+    "mood": [
+      "energetic",
+      "futuristic"
+    ],
+    "palette": "neon",
+    "use": [
+      "story",
+      "product",
+      "news"
+    ],
+    "new": true
+  },
+  "patlatilmis-gorunum": {
+    "category": "3d",
+    "mood": [
+      "serious",
+      "calm"
+    ],
+    "palette": "light",
+    "use": [
+      "product",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "bilye-parkuru": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "warm"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "rontgen-3d": {
+    "category": "3d",
+    "mood": [
+      "serious",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "led-duvar": {
+    "category": "3d",
+    "mood": [
+      "energetic",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "news",
+      "product",
+      "data"
+    ],
+    "new": true
+  },
+  "sisirme-3d": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "product",
+      "explainer",
+      "story"
+    ],
+    "new": true
+  },
+  "yagli-boya-3d": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "education",
+      "explainer"
+    ],
+    "new": true
+  },
+  "devre-sehri": {
+    "category": "3d",
+    "mood": [
+      "futuristic",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "explainer",
+      "product",
+      "data"
+    ],
+    "new": true
+  },
+  "beyaz-maket": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "serious"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "fabrika-hatti": {
+    "category": "3d",
+    "mood": [
+      "energetic",
+      "fun"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "product"
+    ],
+    "new": true
+  },
+  "cam-ve-isik": {
+    "category": "3d",
+    "mood": [
+      "luxury",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "data",
+      "explainer"
+    ],
+    "new": true
+  },
+  "veri-silueti": {
+    "category": "3d",
+    "mood": [
+      "serious",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "data",
+      "news",
+      "explainer"
+    ],
+    "new": true
+  },
+  "voksel-3d": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "story"
+    ],
+    "new": true
+  },
+  "murekkep-cizgi-3d": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "oyuncak-bloklar": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "education",
+      "explainer",
+      "story"
+    ],
+    "new": true
+  },
+  "parcacik-surusu": {
+    "category": "3d",
+    "mood": [
+      "futuristic",
+      "calm"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "data",
+      "explainer"
+    ],
+    "new": true
+  },
+  "muze-galerisi": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "luxury"
+    ],
+    "palette": "light",
+    "use": [
+      "story",
+      "education",
+      "explainer"
+    ],
+    "new": true
+  },
+  "igne-duvari": {
+    "category": "3d",
+    "mood": [
+      "serious",
+      "futuristic"
+    ],
+    "palette": "dark",
+    "use": [
+      "product",
+      "data",
+      "explainer"
+    ],
+    "new": true
+  },
+  "kursun-kalem-3d": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "mono",
+    "use": [
+      "education",
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "domino-zinciri": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "energetic"
+    ],
+    "palette": "colorful",
+    "use": [
+      "explainer",
+      "education",
+      "story"
+    ],
+    "new": true
+  },
+  "dugum-agi-3d": {
+    "category": "3d",
+    "mood": [
+      "futuristic",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "explainer",
+      "data",
+      "product"
+    ],
+    "new": true
+  },
+  "golge-kutusu": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "palette": "dark",
+    "use": [
+      "story",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "katman-yigini": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "futuristic"
+    ],
+    "palette": "light",
+    "use": [
+      "explainer",
+      "product",
+      "education"
+    ],
+    "new": true
+  },
+  "noktali-tarama-3d": {
+    "category": "3d",
+    "mood": [
+      "futuristic",
+      "serious"
+    ],
+    "palette": "mono",
+    "use": [
+      "explainer",
+      "news",
+      "story"
+    ],
+    "new": true
+  },
+  "yuzen-ekranlar": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "futuristic"
+    ],
+    "palette": "light",
+    "use": [
+      "product",
+      "explainer"
+    ],
+    "new": true
+  },
+  "cihaz-vitrini": {
+    "category": "3d",
+    "mood": [
+      "luxury",
+      "serious"
+    ],
+    "palette": "dark",
+    "use": [
+      "product"
+    ],
+    "new": true
+  },
+  "studyo-urun": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "luxury"
+    ],
+    "palette": "pastel",
+    "use": [
+      "product",
+      "explainer"
+    ],
+    "new": true
+  },
+  "palet-tabela": {
+    "category": "3d",
+    "mood": [
+      "serious",
+      "energetic"
+    ],
+    "palette": "dark",
+    "use": [
+      "news",
+      "data",
+      "story"
+    ],
+    "new": true
+  },
+  "buyuk-ikon-3d": {
+    "category": "3d",
+    "mood": [
+      "fun",
+      "calm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "product",
+      "explainer",
+      "education"
+    ],
+    "new": true
+  },
+  "kabartma-3d": {
+    "category": "3d",
+    "mood": [
+      "calm",
+      "luxury"
+    ],
+    "palette": "light",
+    "use": [
+      "product",
+      "story",
+      "explainer"
+    ],
+    "new": true
+  },
+  "anit-yazi": {
+    "category": "3d",
+    "mood": [
+      "serious",
+      "warm"
+    ],
+    "palette": "colorful",
+    "use": [
+      "story",
+      "news",
+      "explainer"
+    ],
+    "new": true
+  }
+}

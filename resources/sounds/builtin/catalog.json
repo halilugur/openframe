@@ -1,0 +1,1895 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "id": "whoosh-fast-up",
+      "file": "whoosh-fast-up.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, fast up",
+        "tr": "Hışırtı, hızlı yükselen"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 0.4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-fast-down",
+      "file": "whoosh-fast-down.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, fast down",
+        "tr": "Hışırtı, hızlı alçalan"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 0.4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-short-pass",
+      "file": "whoosh-short-pass.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, short pass",
+        "tr": "Hışırtı, kısa geçiş"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 0.6,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-soft-pass",
+      "file": "whoosh-soft-pass.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, soft pass",
+        "tr": "Hışırtı, yumuşak geçiş"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 0.8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-airy-up",
+      "file": "whoosh-airy-up.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, airy up",
+        "tr": "Hışırtı, havadar yükselen"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 0.8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-deep-pass",
+      "file": "whoosh-deep-pass.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, deep pass",
+        "tr": "Hışırtı, derin geçiş"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 1,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-long-pass",
+      "file": "whoosh-long-pass.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, long pass",
+        "tr": "Hışırtı, uzun geçiş"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 1.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-long-up",
+      "file": "whoosh-long-up.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, long up",
+        "tr": "Hışırtı, uzun yükselen"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 1.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-long-down",
+      "file": "whoosh-long-down.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, long down",
+        "tr": "Hışırtı, uzun alçalan"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 1.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-bright-pass",
+      "file": "whoosh-bright-pass.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, bright pass",
+        "tr": "Hışırtı, parlak geçiş"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 0.7,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-wide-pass",
+      "file": "whoosh-wide-pass.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, wide pass",
+        "tr": "Hışırtı, geniş geçiş"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 1,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "whoosh-double",
+      "file": "whoosh-double.opus",
+      "category": "whoosh",
+      "title": {
+        "en": "Whoosh, double",
+        "tr": "Hışırtı, çift"
+      },
+      "tags": [
+        "whoosh",
+        "swish",
+        "transition",
+        "air",
+        "geçiş",
+        "hışırtı",
+        "vınlama",
+        "hava"
+      ],
+      "durationS": 0.9,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-quick-up",
+      "file": "swoosh-quick-up.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, quick up",
+        "tr": "Vızz, hızlı yükselen"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-quick-down",
+      "file": "swoosh-quick-down.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, quick down",
+        "tr": "Vızz, hızlı alçalan"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-thin",
+      "file": "swoosh-thin.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, thin",
+        "tr": "Vızz, ince"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.35,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-sharp",
+      "file": "swoosh-sharp.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, sharp",
+        "tr": "Vızz, keskin"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.25,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-soft",
+      "file": "swoosh-soft.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, soft",
+        "tr": "Vızz, yumuşak"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-flick",
+      "file": "swoosh-flick.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, flick",
+        "tr": "Vızz, fiske"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-whip",
+      "file": "swoosh-whip.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, whip crack",
+        "tr": "Vızz, kırbaç"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.45,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "swoosh-snap",
+      "file": "swoosh-snap.opus",
+      "category": "swoosh",
+      "title": {
+        "en": "Swoosh, snap",
+        "tr": "Vızz, çıtırtı"
+      },
+      "tags": [
+        "swoosh",
+        "swipe",
+        "fast",
+        "transition",
+        "kaydırma",
+        "hızlı",
+        "geçiş",
+        "vızz"
+      ],
+      "durationS": 0.4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-sine-2s",
+      "file": "riser-sine-2s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, tone 2 s",
+        "tr": "Yükselen, ton 2 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-noise-2s",
+      "file": "riser-noise-2s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, noise 2 s",
+        "tr": "Yükselen, gürültü 2 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-sine-4s",
+      "file": "riser-sine-4s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, tone 4 s",
+        "tr": "Yükselen, ton 4 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-noise-4s",
+      "file": "riser-noise-4s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, noise 4 s",
+        "tr": "Yükselen, gürültü 4 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-sine-8s",
+      "file": "riser-sine-8s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, tone 8 s",
+        "tr": "Yükselen, ton 8 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-noise-8s",
+      "file": "riser-noise-8s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, noise 8 s",
+        "tr": "Yükselen, gürültü 8 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-tension-4s",
+      "file": "riser-tension-4s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, tension 4 s",
+        "tr": "Yükselen, gerilim 4 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "riser-synth-2s",
+      "file": "riser-synth-2s.opus",
+      "category": "riser",
+      "title": {
+        "en": "Riser, synth 2 s",
+        "tr": "Yükselen, synth 2 sn"
+      },
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "rise",
+        "yükselen",
+        "gerilim",
+        "yükseliş"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "drop-tone-1s",
+      "file": "drop-tone-1s.opus",
+      "category": "drop",
+      "title": {
+        "en": "Downer, tone 1 s",
+        "tr": "Alçalan, ton 1 sn"
+      },
+      "tags": [
+        "drop",
+        "downer",
+        "fall",
+        "down",
+        "düşüş",
+        "alçalan",
+        "iniş"
+      ],
+      "durationS": 1,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "drop-tone-2s",
+      "file": "drop-tone-2s.opus",
+      "category": "drop",
+      "title": {
+        "en": "Downer, tone 2 s",
+        "tr": "Alçalan, ton 2 sn"
+      },
+      "tags": [
+        "drop",
+        "downer",
+        "fall",
+        "down",
+        "düşüş",
+        "alçalan",
+        "iniş"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "drop-noise-2s",
+      "file": "drop-noise-2s.opus",
+      "category": "drop",
+      "title": {
+        "en": "Downer, noise 2 s",
+        "tr": "Alçalan, gürültü 2 sn"
+      },
+      "tags": [
+        "drop",
+        "downer",
+        "fall",
+        "down",
+        "düşüş",
+        "alçalan",
+        "iniş"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "drop-sub",
+      "file": "drop-sub.opus",
+      "category": "drop",
+      "title": {
+        "en": "Drop, sub boom",
+        "tr": "Düşüş, derin gümleme"
+      },
+      "tags": [
+        "drop",
+        "downer",
+        "fall",
+        "down",
+        "düşüş",
+        "alçalan",
+        "iniş"
+      ],
+      "durationS": 1.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "drop-tape-stop",
+      "file": "drop-tape-stop.opus",
+      "category": "drop",
+      "title": {
+        "en": "Drop, tape stop",
+        "tr": "Düşüş, bant durması"
+      },
+      "tags": [
+        "drop",
+        "downer",
+        "fall",
+        "down",
+        "düşüş",
+        "alçalan",
+        "iniş"
+      ],
+      "durationS": 0.8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "drop-bass",
+      "file": "drop-bass.opus",
+      "category": "drop",
+      "title": {
+        "en": "Drop, bass hit",
+        "tr": "Düşüş, bas vuruşu"
+      },
+      "tags": [
+        "drop",
+        "downer",
+        "fall",
+        "down",
+        "düşüş",
+        "alçalan",
+        "iniş"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-high",
+      "file": "pop-high.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, high",
+        "tr": "Pıt, ince"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.18,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-mid",
+      "file": "pop-mid.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, mid",
+        "tr": "Pıt, orta"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-low",
+      "file": "pop-low.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, low",
+        "tr": "Pıt, kalın"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.25,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-bubble",
+      "file": "pop-bubble.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, bubble",
+        "tr": "Pıt, baloncuk"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-soft",
+      "file": "pop-soft.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, soft",
+        "tr": "Pıt, yumuşak"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.25,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-pluck",
+      "file": "pop-pluck.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, pluck",
+        "tr": "Pıt, çekme"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.35,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-double",
+      "file": "pop-double.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, double",
+        "tr": "Pıt, çift"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.35,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "pop-cork",
+      "file": "pop-cork.opus",
+      "category": "pop",
+      "title": {
+        "en": "Pop, cork",
+        "tr": "Pıt, mantar"
+      },
+      "tags": [
+        "pop",
+        "bubble",
+        "blip",
+        "patlama",
+        "baloncuk",
+        "pıt"
+      ],
+      "durationS": 0.3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-soft",
+      "file": "click-soft.opus",
+      "category": "click",
+      "title": {
+        "en": "Click, soft",
+        "tr": "Tık, yumuşak"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.12,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-sharp",
+      "file": "click-sharp.opus",
+      "category": "click",
+      "title": {
+        "en": "Click, sharp",
+        "tr": "Tık, keskin"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.12,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-mouse",
+      "file": "click-mouse.opus",
+      "category": "click",
+      "title": {
+        "en": "Click, mouse",
+        "tr": "Tık, fare"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.195,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-tick",
+      "file": "click-tick.opus",
+      "category": "click",
+      "title": {
+        "en": "Tick",
+        "tr": "Çıt"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.12,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-tock",
+      "file": "click-tock.opus",
+      "category": "click",
+      "title": {
+        "en": "Tock, wooden",
+        "tr": "Tok, tahta"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.12,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-switch",
+      "file": "click-switch.opus",
+      "category": "click",
+      "title": {
+        "en": "Click, switch",
+        "tr": "Tık, anahtar"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.15,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-pen",
+      "file": "click-pen.opus",
+      "category": "click",
+      "title": {
+        "en": "Click, pen",
+        "tr": "Tık, kalem"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.23,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-clock",
+      "file": "click-clock.opus",
+      "category": "click",
+      "title": {
+        "en": "Tick, clock",
+        "tr": "Çıt, saat"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.62,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-toggle-on",
+      "file": "click-toggle-on.opus",
+      "category": "click",
+      "title": {
+        "en": "Toggle on",
+        "tr": "Aç düğmesi"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.18,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "click-toggle-off",
+      "file": "click-toggle-off.opus",
+      "category": "click",
+      "title": {
+        "en": "Toggle off",
+        "tr": "Kapat düğmesi"
+      },
+      "tags": [
+        "click",
+        "tick",
+        "ui",
+        "button",
+        "tık",
+        "çıt",
+        "düğme",
+        "tıklama"
+      ],
+      "durationS": 0.18,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-bright",
+      "file": "ding-bright.opus",
+      "category": "ding",
+      "title": {
+        "en": "Ding, bright",
+        "tr": "Zil, parlak"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-soft",
+      "file": "ding-soft.opus",
+      "category": "ding",
+      "title": {
+        "en": "Ding, soft",
+        "tr": "Zil, yumuşak"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-bell",
+      "file": "ding-bell.opus",
+      "category": "ding",
+      "title": {
+        "en": "Bell",
+        "tr": "Çan"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-bell-low",
+      "file": "ding-bell-low.opus",
+      "category": "ding",
+      "title": {
+        "en": "Bell, low",
+        "tr": "Çan, pes"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 3.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-glass",
+      "file": "ding-glass.opus",
+      "category": "ding",
+      "title": {
+        "en": "Ding, glass",
+        "tr": "Zil, cam"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-chime-up",
+      "file": "ding-chime-up.opus",
+      "category": "ding",
+      "title": {
+        "en": "Chime, up",
+        "tr": "Çınlama, yükselen"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 1.8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-chime-down",
+      "file": "ding-chime-down.opus",
+      "category": "ding",
+      "title": {
+        "en": "Chime, down",
+        "tr": "Çınlama, alçalan"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 1.8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-triad",
+      "file": "ding-triad.opus",
+      "category": "ding",
+      "title": {
+        "en": "Chime, three notes",
+        "tr": "Çınlama, üç nota"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 2.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-correct",
+      "file": "ding-correct.opus",
+      "category": "ding",
+      "title": {
+        "en": "Ding, correct",
+        "tr": "Zil, doğru"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 1.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "ding-sparkle",
+      "file": "ding-sparkle.opus",
+      "category": "ding",
+      "title": {
+        "en": "Chime, sparkle",
+        "tr": "Çınlama, pırıltı"
+      },
+      "tags": [
+        "ding",
+        "chime",
+        "bell",
+        "zil",
+        "çan",
+        "çınlama"
+      ],
+      "durationS": 1.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-boop",
+      "file": "notify-boop.opus",
+      "category": "notify",
+      "title": {
+        "en": "Boop, soft",
+        "tr": "Bip, yumuşak"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 0.4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-boop-low",
+      "file": "notify-boop-low.opus",
+      "category": "notify",
+      "title": {
+        "en": "Boop, low",
+        "tr": "Bip, kalın"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 0.45,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-boop-double",
+      "file": "notify-boop-double.opus",
+      "category": "notify",
+      "title": {
+        "en": "Boop, double",
+        "tr": "Bip, çift"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 0.55,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-message",
+      "file": "notify-message.opus",
+      "category": "notify",
+      "title": {
+        "en": "Notification, message",
+        "tr": "Bildirim, mesaj"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 0.9,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-success",
+      "file": "notify-success.opus",
+      "category": "notify",
+      "title": {
+        "en": "Notification, success",
+        "tr": "Bildirim, başarılı"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 1,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-blip",
+      "file": "notify-blip.opus",
+      "category": "notify",
+      "title": {
+        "en": "Blip",
+        "tr": "Bip, kısa"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 0.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-alert",
+      "file": "notify-alert.opus",
+      "category": "notify",
+      "title": {
+        "en": "Alert, three beeps",
+        "tr": "Uyarı, üç bip"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 0.75,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "notify-error",
+      "file": "notify-error.opus",
+      "category": "notify",
+      "title": {
+        "en": "Error buzz",
+        "tr": "Hata sesi"
+      },
+      "tags": [
+        "notification",
+        "boop",
+        "beep",
+        "alert",
+        "bildirim",
+        "uyarı",
+        "bip"
+      ],
+      "durationS": 0.6,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-boom",
+      "file": "impact-boom.opus",
+      "category": "impact",
+      "title": {
+        "en": "Impact, boom",
+        "tr": "Darbe, gümleme"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 2.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-thud",
+      "file": "impact-thud.opus",
+      "category": "impact",
+      "title": {
+        "en": "Impact, thud",
+        "tr": "Darbe, tok"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 0.6,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-punch",
+      "file": "impact-punch.opus",
+      "category": "impact",
+      "title": {
+        "en": "Impact, punch",
+        "tr": "Darbe, yumruk"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 0.45,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-hit-hard",
+      "file": "impact-hit-hard.opus",
+      "category": "impact",
+      "title": {
+        "en": "Hit, hard",
+        "tr": "Vuruş, sert"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 1.2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-soft",
+      "file": "impact-soft.opus",
+      "category": "impact",
+      "title": {
+        "en": "Hit, soft",
+        "tr": "Vuruş, yumuşak"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 0.6,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-cinematic",
+      "file": "impact-cinematic.opus",
+      "category": "impact",
+      "title": {
+        "en": "Impact, cinematic",
+        "tr": "Darbe, sinematik"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 4.18,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-slam",
+      "file": "impact-slam.opus",
+      "category": "impact",
+      "title": {
+        "en": "Impact, slam",
+        "tr": "Darbe, çarpma"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 1.545,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "impact-metal",
+      "file": "impact-metal.opus",
+      "category": "impact",
+      "title": {
+        "en": "Hit, metal",
+        "tr": "Vuruş, metal"
+      },
+      "tags": [
+        "impact",
+        "hit",
+        "boom",
+        "thud",
+        "darbe",
+        "vuruş",
+        "gümleme"
+      ],
+      "durationS": 2,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "glitch-stutter",
+      "file": "glitch-stutter.opus",
+      "category": "glitch",
+      "title": {
+        "en": "Glitch, stutter",
+        "tr": "Bozulma, kekeleme"
+      },
+      "tags": [
+        "glitch",
+        "digital",
+        "error",
+        "bozulma",
+        "dijital",
+        "parazit"
+      ],
+      "durationS": 0.6,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "glitch-digital",
+      "file": "glitch-digital.opus",
+      "category": "glitch",
+      "title": {
+        "en": "Glitch, digital",
+        "tr": "Bozulma, dijital"
+      },
+      "tags": [
+        "glitch",
+        "digital",
+        "error",
+        "bozulma",
+        "dijital",
+        "parazit"
+      ],
+      "durationS": 0.6,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "glitch-bitcrush",
+      "file": "glitch-bitcrush.opus",
+      "category": "glitch",
+      "title": {
+        "en": "Glitch, bitcrush",
+        "tr": "Bozulma, bit ezme"
+      },
+      "tags": [
+        "glitch",
+        "digital",
+        "error",
+        "bozulma",
+        "dijital",
+        "parazit"
+      ],
+      "durationS": 0.8,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "glitch-buzz",
+      "file": "glitch-buzz.opus",
+      "category": "glitch",
+      "title": {
+        "en": "Glitch, buzz",
+        "tr": "Bozulma, vızıltı"
+      },
+      "tags": [
+        "glitch",
+        "digital",
+        "error",
+        "bozulma",
+        "dijital",
+        "parazit"
+      ],
+      "durationS": 0.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "glitch-short",
+      "file": "glitch-short.opus",
+      "category": "glitch",
+      "title": {
+        "en": "Glitch, short",
+        "tr": "Bozulma, kısa"
+      },
+      "tags": [
+        "glitch",
+        "digital",
+        "error",
+        "bozulma",
+        "dijital",
+        "parazit"
+      ],
+      "durationS": 0.25,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "glitch-data",
+      "file": "glitch-data.opus",
+      "category": "glitch",
+      "title": {
+        "en": "Glitch, data",
+        "tr": "Bozulma, veri"
+      },
+      "tags": [
+        "glitch",
+        "digital",
+        "error",
+        "bozulma",
+        "dijital",
+        "parazit"
+      ],
+      "durationS": 0.75,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "typing-slow",
+      "file": "typing-slow.opus",
+      "category": "typing",
+      "title": {
+        "en": "Typing, slow",
+        "tr": "Yazma, yavaş"
+      },
+      "tags": [
+        "typing",
+        "keyboard",
+        "keys",
+        "yazma",
+        "klavye",
+        "tuş"
+      ],
+      "durationS": 3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "typing-fast",
+      "file": "typing-fast.opus",
+      "category": "typing",
+      "title": {
+        "en": "Typing, fast",
+        "tr": "Yazma, hızlı"
+      },
+      "tags": [
+        "typing",
+        "keyboard",
+        "keys",
+        "yazma",
+        "klavye",
+        "tuş"
+      ],
+      "durationS": 3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "typing-burst",
+      "file": "typing-burst.opus",
+      "category": "typing",
+      "title": {
+        "en": "Typing, short burst",
+        "tr": "Yazma, kısa"
+      },
+      "tags": [
+        "typing",
+        "keyboard",
+        "keys",
+        "yazma",
+        "klavye",
+        "tuş"
+      ],
+      "durationS": 1.5,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "typing-spaces",
+      "file": "typing-spaces.opus",
+      "category": "typing",
+      "title": {
+        "en": "Typing, with spaces",
+        "tr": "Yazma, boşluklu"
+      },
+      "tags": [
+        "typing",
+        "keyboard",
+        "keys",
+        "yazma",
+        "klavye",
+        "tuş"
+      ],
+      "durationS": 4,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "typing-soft",
+      "file": "typing-soft.opus",
+      "category": "typing",
+      "title": {
+        "en": "Typing, soft",
+        "tr": "Yazma, yumuşak"
+      },
+      "tags": [
+        "typing",
+        "keyboard",
+        "keys",
+        "yazma",
+        "klavye",
+        "tuş"
+      ],
+      "durationS": 3,
+      "licence": "Openframe",
+      "author": "Openframe"
+    },
+    {
+      "id": "typing-long",
+      "file": "typing-long.opus",
+      "category": "typing",
+      "title": {
+        "en": "Typing, long",
+        "tr": "Yazma, uzun"
+      },
+      "tags": [
+        "typing",
+        "keyboard",
+        "keys",
+        "yazma",
+        "klavye",
+        "tuş"
+      ],
+      "durationS": 6,
+      "licence": "Openframe",
+      "author": "Openframe"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[package]
+name = "openframe-cut"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+tokio.workspace = true
+openframe-project = { path = "../openframe-project" }
+openframe-core = { path = "../openframe-core" }
+tiny-skia = "0.11"
+ab_glyph = "0.2"
+
+[dev-dependencies]
+tempfile.workspace = true
+openframe-ai = { path = "../openframe-ai" }
